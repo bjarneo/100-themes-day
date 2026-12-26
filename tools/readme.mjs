@@ -134,7 +134,6 @@ const readme = `# 100 Omarchy day themes
 This repo has 100 light themes for [Omarchy](https://omarchy.org). They are the day versions of the [100 dark themes](${NIGHT_REPO}). Each theme has a 16-color ANSI palette, a background with the Omarchy wordmark, and a background drawn for its colors.
 
 - Gallery: [${SITE.replace('https://', '')}](${SITE})
-- Promo video: [\`assets/promo.mp4\`](assets/promo.mp4)
 - Themes: 100 folders at the root of this repo, one folder for each theme.
 
 Every folder name ends in \`-day\`. You can install the day and the night version of a theme at the same time.
