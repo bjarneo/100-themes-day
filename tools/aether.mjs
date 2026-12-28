@@ -1,5 +1,5 @@
-// Writes the lighter background copies that the Aether links in index.html
-// download. Aether stops a download after 60 seconds, so the 6K files can
+// Writes the lighter background copies that the Aether command from index.html
+// downloads. Aether stops a download after 60 seconds, so the 6K files can
 // fail on a slow connection. The copies are 3840x2160 and about 300 KB.
 //
 //   node tools/aether.mjs
